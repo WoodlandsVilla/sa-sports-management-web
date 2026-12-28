@@ -1,0 +1,30 @@
+# SA Sports Management
+
+> SA Sports Management is a private performance log for football coaches and athletes. It records coached training, fitness markers, extra activities, events and wearable data per athlete, calculates training load and attendance, and lets a coaching team share one squad across browsers with email-code sign-in.
+
+The app is a signed-in workspace rather than a public reading site. Each athlete has a profile, and every entry belongs to that profile inside a workspace. Coaches invited by a team owner see the same athletes and records. No data is public and nothing here is medical advice.
+
+## Key pages
+
+- [Home](https://woodlandsvilla.github.io/sa-sports-management-web/): dashboard with the season summary, seven-day training load chart, attendance, logging streak, upcoming events and the latest fitness markers.
+- [Athlete profiles](https://woodlandsvilla.github.io/sa-sports-management-web/profile): one profile per athlete with name, sport, squad and season; the active athlete drives every other page.
+- [Season records](https://woodlandsvilla.github.io/sa-sports-management-web/records): the full history for the selected athlete, filterable by type and searchable, with CSV export.
+- [Wearables](https://woodlandsvilla.github.io/sa-sports-management-web/wearables): upload watch, ring or app exports (CSV or JSON) to save daily steps, sleep, resting heart rate, HRV and energy on an athlete profile.
+- [Training](https://woodlandsvilla.github.io/sa-sports-management-web/training): coached sessions with minutes and RPE, feeding training load and the acute to chronic ratio.
+- [Fitness](https://woodlandsvilla.github.io/sa-sports-management-web/fitness): readiness, sleep, resting heart rate, sprint times and personal bests as fitness markers.
+- [Activities](https://woodlandsvilla.github.io/sa-sports-management-web/activities): extra work outside coached sessions such as runs, gym, swimming and mobility.
+- [Events](https://woodlandsvilla.github.io/sa-sports-management-web/events): matches, camps, clinics and trials with attended or missed attendance.
+- [Team and account](https://woodlandsvilla.github.io/sa-sports-management-web/admin): email-code sign-in, shared teams of up to 20 coaches, invitations and CSV export.
+
+## How the numbers work
+
+- Training load is session minutes multiplied by rate of perceived exertion (RPE, 1 to 10). Only completed coached training counts.
+- Acute : chronic is the last seven days of load divided by the four week weekly average.
+- Event attendance is the share of attended events across the last 28 days.
+- Fitness markers keep their own value and unit so trends stay comparable.
+
+## Notes
+
+- Data is stored per workspace in Convex and is only visible to signed-in members of that team.
+- The app is not a medical device and gives no diagnosis, treatment or health advice.
+- Pages behind sign-in render their app shell and explanatory copy for crawlers; personal records require authentication.
