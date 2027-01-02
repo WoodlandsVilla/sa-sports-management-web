@@ -1,0 +1,1 @@
+import{t}from"./squad-app-DK-fLumo.js";import{_ as e}from"./index-DajvmU5o.js";var n=e(),r=()=>n.jsx(t,{});export{r as component};

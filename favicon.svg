@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SA Sports Management">
+  <defs>
+    <clipPath id="tile"><rect width="64" height="64" rx="14" /></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="hsl(225 100% 20%)" />
+    <rect y="48" width="64" height="4" fill="hsl(2 72% 47%)" />
+    <rect y="52" width="64" height="12" fill="hsl(157 100% 24%)" />
+    <text x="32" y="41" text-anchor="middle" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="900" font-style="italic" letter-spacing="-1" fill="hsl(41 100% 54%)">SA</text>
+  </g>
+</svg>

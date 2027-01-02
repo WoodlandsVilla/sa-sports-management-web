@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://woodlandsvilla.github.io/sa-sports-management-web/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://woodlandsvilla.github.io/sa-sports-management-web/profile</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://woodlandsvilla.github.io/sa-sports-management-web/records</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://woodlandsvilla.github.io/sa-sports-management-web/wearables</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://woodlandsvilla.github.io/sa-sports-management-web/training</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://woodlandsvilla.github.io/sa-sports-management-web/fitness</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://woodlandsvilla.github.io/sa-sports-management-web/activities</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://woodlandsvilla.github.io/sa-sports-management-web/events</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://woodlandsvilla.github.io/sa-sports-management-web/admin</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+</urlset>
